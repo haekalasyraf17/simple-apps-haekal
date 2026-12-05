@@ -1,4 +1,2 @@
-const name = "adly"
-
-console.log("welcome ", name)
-
+console.log("hello world")
+console.log("baruuu")
