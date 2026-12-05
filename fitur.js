@@ -1,1 +1,4 @@
-console.log("hello world")
+const name = "adly"
+
+console.log("welcome ", name)
+
